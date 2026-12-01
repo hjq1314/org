@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="综合展示首页：项目展示、文件下载与表单收集入口。">
+  <title>Home · 我的站点</title>
+
+  <!-- 网站小图标（SVG 矢量，替代 favicon.ico） -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- 样式：基础 + 组件 -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ============ 导航 ============ -->
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="站点 Logo">
+        <span>MySite</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="download.html">下载</a>
+        <a href="contact.html">联系 / 表单</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge"><span class="dot"></span> 多页面静态站点 · GitHub Pages 可部署</span>
+      <h1>把展示、下载与收集<br>放进同一个站点</h1>
+      <p class="lead">
+        苹果风浅色渐变界面，项目卡片由 JSON 数据驱动，Release 文件直链下载，
+        内嵌第三方表单收集反馈与上传文件。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="download.html">前往下载</a>
+        <a class="btn btn-ghost" href="contact.html">提交反馈</a>
+      </div>
+      <div class="hero-art">
+        <img src="assets/img/hero.svg" alt="首页插画">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 特性 ============ -->
+  <section>
+    <div class="container">
+      <span class="eyebrow">Features</span>
+      <h2 class="section-title">这套站点包含什么</h2>
+      <p class="section-sub">从页面骨架到样式、脚本、图片、数据文件，分类放在仓库对应目录里。</p>
+
+      <div class="grid grid-3">
+        <div class="card feature reveal">
+          <div class="icon">◈</div>
+          <h3>多页面结构</h3>
+          <p>首页、关于、下载、联系四个 HTML 页面互相跳转，导航栏自动高亮当前页。</p>
+        </div>
+        <div class="card feature reveal">
+          <div class="icon">✦</div>
+          <h3>数据驱动渲染</h3>
+          <p>项目列表读取 assets/data/projects.json，改数据即可更新页面，无需改 HTML。</p>
+        </div>
+        <div class="card feature reveal">
+          <div class="icon">⇩</div>
+          <h3>Release 直链下载</h3>
+          <p>安装包、压缩包挂在 GitHub Release，下载按钮使用 latest/download 固定格式。</p>
+        </div>
+        <div class="card feature reveal">
+          <div class="icon">✎</div>
+          <h3>表单收集入口</h3>
+          <p>联系页内嵌第三方智能表单，文字与上传文件保存在表单后台，不写入仓库。</p>
+        </div>
+        <div class="card feature reveal">
+          <div class="icon">◐</div>
+          <h3>响应式适配</h3>
+          <p>桌面与手机自动重排，毛玻璃卡片、圆角与柔和渐变随屏幕宽度自适应。</p>
+        </div>
+        <div class="card feature reveal">
+          <div class="icon">❖</div>
+          <h3>资源分类存放</h3>
+          <p>图片、字体、音视频、数据各有独立目录，引用路径清晰，便于后续维护。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 项目展示（JS 渲染） ============ -->
+  <section>
+    <div class="container">
+      <span class="eyebrow">Projects</span>
+      <h2 class="section-title">项目一览</h2>
+      <p class="section-sub">下面的卡片由 js/projects.js 读取 JSON 后自动生成。</p>
+      <div class="grid grid-3" id="project-grid"><!-- 注入项目卡片 --></div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section>
+    <div class="container">
+      <div class="card" style="text-align:center; padding:48px 28px;">
+        <h2 class="section-title">需要下载文件，或有话想说？</h2>
+        <p class="section-sub" style="margin:0 auto 28px;">文件从 Release 获取；反馈通过表单提交到对应后台。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="download.html">查看下载列表</a>
+          <a class="btn btn-ghost" href="contact.html">打开表单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> MySite. 保留所有权利。</span>
+      <span>静态站点 · 托管于 GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- 脚本：全局交互 + 项目渲染 -->
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
