@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="文件下载列表：安装包、源码包与文档，来自 GitHub Release。">
+  <title>Download · 文件下载</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="站点 Logo">
+        <span>MySite</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="download.html">下载</a>
+        <a href="contact.html">联系 / 表单</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">Downloads</span>
+      <h1 class="section-title">文件下载</h1>
+      <p class="section-sub">
+        下面的按钮链接目前是占位格式。发布 Release 后，把每条按钮的
+        <code>href</code> 替换成你自己仓库的真实下载地址即可。
+      </p>
+
+      <!--
+        ============================================================
+        【Release 链接替换说明】
+        1. 上传文件到仓库的 Release（Draft a new release）。
+        2. 推荐使用固定最新版直链格式：
+           https://github.com/你的用户名/仓库名/releases/latest/download/文件名
+        3. 也可以用指定版本：
+           https://github.com/你的用户名/仓库名/releases/download/v1.0.0/文件名
+        4. 把下面每条 <a> 的 href 换成上面真实地址。
+        注意：Release 单文件 ≤ 2GB，单个 Release 附件 ≤ 1000 个。
+        ============================================================
+      -->
+
+      <div class="download-list">
+
+        <!-- 1. Windows 安装包 -->
+        <div class="card download-item reveal">
+          <div class="file-icon">EXE</div>
+          <div class="meta">
+            <h3>Windows 安装包 <span class="size">约 48 MB</span></h3>
+            <p>Windows 桌面端安装程序，双击按提示安装即可。</p>
+          </div>
+          <!-- TODO: 替换为真实 Release 地址 -->
+          <a class="btn btn-primary"
+             href="https://github.com/你的用户名/仓库名/releases/latest/download/setup-windows.exe"
+             target="_blank" rel="noopener">下载</a>
+        </div>
+
+        <!-- 2. macOS 安装包 -->
+        <div class="card download-item reveal">
+          <div class="file-icon">PKG</div>
+          <div class="meta">
+            <h3>macOS 安装包 <span class="size">约 52 MB</span></h3>
+            <p>macOS 版本安装包，下载后按系统提示完成安装。</p>
+          </div>
+          <a class="btn btn-primary"
+             href="https://github.com/你的用户名/仓库名/releases/latest/download/setup-macos.pkg"
+             target="_blank" rel="noopener">下载</a>
+        </div>
+
+        <!-- 3. 源码压缩包 -->
+        <div class="card download-item reveal">
+          <div class="file-icon">ZIP</div>
+          <div class="meta">
+            <h3>源码压缩包 <span class="size">约 2 MB</span></h3>
+            <p>当前站点全部源码，含 HTML / CSS / JS / 资源目录。</p>
+          </div>
+          <a class="btn btn-ghost"
+             href="https://github.com/你的用户名/仓库名/releases/latest/download/source-code.zip"
+             target="_blank" rel="noopener">下载</a>
+        </div>
+
+        <!-- 4. 说明文档 PDF -->
+        <div class="card download-item reveal">
+          <div class="file-icon">PDF</div>
+          <div class="meta">
+            <h3>使用说明文档 <span class="size">约 1.2 MB</span></h3>
+            <p>安装、配置与常见问题说明，可在线预览或下载。</p>
+          </div>
+          <a class="btn btn-ghost"
+             href="https://github.com/你的用户名/仓库名/releases/latest/download/manual.pdf"
+             target="_blank" rel="noopener">下载</a>
+        </div>
+
+      </div>
+
+      <p class="form-note" style="margin-top:24px;">
+        提示：Release 附件链接属于 CDN 分发；删除附件后，已缓存的链接在短时间内可能仍可访问，
+        属正常缓存现象，等待缓存过期即可。
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> MySite. 保留所有权利。</span>
+      <span><a href="index.html" style="color:var(--brand-1);">返回首页</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

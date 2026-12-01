@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="联系与反馈：内嵌第三方智能表单，收集文字与上传文件。">
+  <title>Contact · 联系 / 表单</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="站点 Logo">
+        <span>MySite</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="download.html">下载</a>
+        <a href="contact.html">联系 / 表单</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1 class="section-title">提交反馈 / 上传文件</h1>
+      <p class="section-sub">
+        下面内嵌的是第三方智能表单。把 iframe 的 <code>src</code> 换成你自己表单的嵌入地址即可；
+        提交的文字与上传文件会保存在表单后台，不会写入本仓库，也不会自动进入 Release。
+      </p>
+
+      <div class="form-wrap reveal">
+        <!--
+          TODO: 把 src 替换为你的表单嵌入地址（WPS 智能表单 / 问卷星 / 金数据等）。
+          跨域 iframe 内部样式无法用本站 CSS 修改；高度需在表单侧开启自适应，
+          否则只能预留固定高度（当前 min-height:720px，可在 components.css 调整）。
+        -->
+        <iframe
+          id="form-frame"
+          src="https://example.com/your-form-embed-url"
+          title="反馈表单"
+          loading="lazy"
+          allow="file *">
+        </iframe>
+      </div>
+
+      <p class="form-note">
+        · 数据存储：第三方表单服务商后台，需登录对应平台查看与导出。<br>
+        · 隐私提醒：敏感信息请勿通过公开表单提交。<br>
+        · 若表单关闭或修改权限，页面内嵌区域会相应无法打开。
+      </p>
+
+      <!--
+        音视频资源引用示例（按需取消注释并替换文件路径）：
+        音频：<audio controls src="assets/media/demo.mp3"></audio>
+        视频：<video controls src="assets/media/demo.mp4" poster="assets/img/hero.svg"></video>
+      -->
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> MySite. 保留所有权利。</span>
+      <span><a href="index.html" style="color:var(--brand-1);">返回首页</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

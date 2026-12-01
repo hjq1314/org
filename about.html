@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于本站：站点定位、目录结构与文件类型说明。">
+  <title>About · 关于本站</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="站点 Logo">
+        <span>MySite</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="download.html">下载</a>
+        <a href="contact.html">联系 / 表单</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">About</span>
+      <h1 class="section-title">关于本站</h1>
+      <p class="section-sub">
+        这是一套面向 GitHub Pages 的多页面静态站点模板：展示项目、提供文件下载、
+        内嵌表单收集反馈。页面本身不提供后端写入能力，提交的数据保存在对应表单后台。
+      </p>
+
+      <!-- 统计数字（示例，可自行修改） -->
+      <div class="stats" style="margin:36px 0;">
+        <div class="reveal">
+          <div class="num">4</div>
+          <div class="label">HTML 页面</div>
+        </div>
+        <div class="reveal">
+          <div class="num">6+</div>
+          <div class="label">资源类型</div>
+        </div>
+        <div class="reveal">
+          <div class="num">3</div>
+          <div class="label">核心区块</div>
+        </div>
+        <div class="reveal">
+          <div class="num">100%</div>
+          <div class="label">静态可部署</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid grid-2">
+        <div class="card reveal">
+          <h3 style="margin-bottom:14px;">目录结构</h3>
+          <p style="color:var(--text-2); font-size:15px; line-height:1.9;">
+            <code>index.html / about.html / download.html / contact.html</code> 页面入口<br>
+            <code>css/</code> 样式表（main + components）<br>
+            <code>js/</code> 交互脚本（main + projects）<br>
+            <code>assets/img/</code> 图片与矢量图标<br>
+            <code>assets/font/</code> 字体文件目录<br>
+            <code>assets/media/</code> 音视频目录<br>
+            <code>assets/data/</code> JSON 数据<br>
+            <code>downloads/</code> 本地占位下载文件说明
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3 style="margin-bottom:14px;">涉及的文件类型</h3>
+          <p style="color:var(--text-2); font-size:15px; line-height:1.9;">
+            · <b>HTML</b>：页面骨架<br>
+            · <b>CSS</b>：外观与布局<br>
+            · <b>JavaScript</b>：交互与渲染<br>
+            · <b>SVG / PNG / JPG / WebP</b>：图片资源<br>
+            · <b>WOFF2 / TTF / OTF</b>：网页字体<br>
+            · <b>JSON / CSV</b>：前端可读数据<br>
+            · <b>MP3 / MP4</b>：音视频<br>
+            · <b>PDF / TXT / ZIP</b>：下载产物
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">站点脉络</h2>
+      <div class="timeline" style="margin-top:28px;">
+        <div class="timeline-item reveal">
+          <time>第一步</time>
+          <h3>新建仓库并上传页面文件</h3>
+          <p>把整套目录上传到 GitHub 仓库，保持相对路径不变。</p>
+        </div>
+        <div class="timeline-item reveal">
+          <time>第二步</time>
+          <h3>开启 GitHub Pages</h3>
+          <p>仓库 Settings → Pages，分支选 main、目录选 /(root)，保存后等待发布。</p>
+        </div>
+        <div class="timeline-item reveal">
+          <time>第三步</time>
+          <h3>挂 Release 下载文件</h3>
+          <p>把安装包上传到 Release，再把下载按钮链接替换为真实 Release 地址。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> MySite. 保留所有权利。</span>
+      <span><a href="index.html" style="color:var(--brand-1);">返回首页</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
