@@ -1,0 +1,286 @@
+/* ============================================================
+   components.css —— 区块组件：Hero / 卡片 / 特性 / 下载 / 表单
+   依赖 main.css 中的变量
+   ============================================================ */
+
+/* ---------- Hero 首屏 ---------- */
+.hero {
+  padding: 88px 0 60px;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow-soft);
+  font-size: 14px;
+  color: var(--text-2);
+  margin-bottom: 28px;
+}
+
+.hero-badge .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-2);
+  box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.18);
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  background: linear-gradient(120deg, var(--text-1) 30%, var(--brand-1) 70%, var(--brand-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+
+.hero p.lead {
+  color: var(--text-2);
+  font-size: clamp(16px, 2vw, 19px);
+  max-width: 640px;
+  margin: 0 auto 34px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-art {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-art svg {
+  width: min(680px, 90%);
+  height: auto;
+  filter: drop-shadow(0 24px 40px rgba(99, 102, 241, 0.18));
+}
+
+/* ---------- 通用卡片 ---------- */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* ---------- 特性项 ---------- */
+.feature .icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+  font-size: 22px;
+}
+
+.feature h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: var(--text-2);
+  font-size: 15px;
+}
+
+/* ---------- 项目卡片（JS 渲染） ---------- */
+.project-card .thumb {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 18px;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+}
+
+.project-card .thumb svg {
+  width: 100%;
+  height: 150px;
+}
+
+.project-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  color: var(--text-2);
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.1);
+  color: var(--brand-1);
+}
+
+/* ---------- 下载列表 ---------- */
+.download-list {
+  display: grid;
+  gap: 18px;
+}
+
+.download-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 26px;
+}
+
+.download-item .file-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #fff;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--brand-2), var(--brand-1));
+}
+
+.download-item .meta {
+  flex: 1;
+}
+
+.download-item .meta h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.download-item .meta p {
+  color: var(--text-2);
+  font-size: 14px;
+}
+
+.download-item .size {
+  color: var(--text-3);
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+/* ---------- 表单嵌入区 ---------- */
+.form-wrap {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.form-wrap iframe {
+  width: 100%;
+  border: none;
+  min-height: 720px;
+}
+
+.form-note {
+  margin-top: 16px;
+  color: var(--text-3);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- 时间线（关于页） ---------- */
+.timeline {
+  border-left: 2px solid rgba(99, 102, 241, 0.25);
+  padding-left: 28px;
+  display: grid;
+  gap: 28px;
+}
+
+.timeline-item h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.timeline-item time {
+  color: var(--brand-1);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.timeline-item p {
+  color: var(--text-2);
+  margin-top: 6px;
+}
+
+/* ---------- 统计数字 ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stats .num {
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(120deg, var(--brand-1), var(--brand-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stats .label {
+  color: var(--text-2);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .download-item { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
