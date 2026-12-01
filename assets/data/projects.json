@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "title": "静态站点模板",
+      "desc": "基于 HTML / CSS / JS 的多页面模板，含导航、卡片网格与下载区，可直接部署到 GitHub Pages。",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "hue": 250
+    },
+    {
+      "title": "Release 文件分发",
+      "desc": "安装包、压缩包挂在 GitHub Release，页面按钮通过 latest/download 直链获取最新版本。",
+      "tags": ["GitHub", "Release", "CDN"],
+      "hue": 200
+    },
+    {
+      "title": "表单收集入口",
+      "desc": "内嵌第三方智能表单，用于收集文字反馈与用户上传文件，数据保存在表单后台。",
+      "tags": ["Form", "iframe", "数据收集"],
+      "hue": 320
+    },
+    {
+      "title": "响应式布局",
+      "desc": "一套代码适配桌面与手机，毛玻璃卡片、圆角与柔和渐变，随屏幕宽度自动重排。",
+      "tags": ["Responsive", "UI"],
+      "hue": 160
+    },
+    {
+      "title": "矢量图标资源",
+      "desc": "使用 SVG 矢量图形作为页面配图，任意缩放不模糊，文件小、加载快。",
+      "tags": ["SVG", "Icon"],
+      "hue": 280
+    },
+    {
+      "title": "本地数据读取",
+      "desc": "页面通过 fetch 读取 JSON 配置，项目卡片由数据驱动渲染，便于后续维护。",
+      "tags": ["JSON", "Fetch"],
+      "hue": 220
+    }
+  ]
+}
